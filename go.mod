@@ -25,7 +25,7 @@ require (
 	github.com/ulikunitz/xz v0.5.18
 	golang.org/x/crypto v0.60.0
 	golang.org/x/crypto/openpgp v0.1.0-deprecated
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 	gopkg.in/ini.v1 v1.68.0
 	sigs.k8s.io/release-utils v0.12.5
 )
